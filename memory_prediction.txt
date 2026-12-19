@@ -1,0 +1,23 @@
+MEMORY EXPLORER PREDICTIONS
+
+1. Dynamic Typing:
+A variable can store different types of values.
+
+2. Names and Objects:
+When b = a, both variables refer to the same list.
+Changing the list through b also changes a.
+
+3. == vs is:
+== checks whether values are equal.
+is checks whether two variables refer to the same object.
+
+4. Mutable vs Immutable:
+Lists are mutable and can be changed.
+Integers are immutable and cannot be changed.
+
+5. Reference Counting:
+Python keeps track of references to objects.
+
+6. Garbage Collection:
+Python garbage collection can remove objects
+involved in circular references.
